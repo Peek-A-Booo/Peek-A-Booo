@@ -1,34 +1,51 @@
-# Hey, I’m Ethan.
+<p align="center">
+  <a href="https://github.com/SoaringLabs">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-peek-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-peek-light.svg">
+      <img src="assets/hero-peek-dark.svg" width="100%" alt="Peek-a-boo, I’m Ethan — Dev | OSS Enthusiast | Code for fun, code with love">
+    </picture>
+  </a>
+</p>
 
-I build apps for iPhone and Mac at [Soaring Labs](https://github.com/SoaringLabs). I have a soft spot for native UI and a good keyboard shortcut.
+<p align="center">
+  <a href="https://sniptick.soaring-labs.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-sniptick-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-sniptick-light.svg"><img src="assets/app-sniptick-dark.svg" width="32%" alt="SnipTick — Menu bar capture, instant paste"></picture></a>&nbsp;<a href="https://fralo.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-fralo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-fralo-light.svg"><img src="assets/app-fralo-dark.svg" width="32%" alt="Fralo — Batch device frames for Mac"></picture></a>&nbsp;<a href="https://tillthen.soaring-labs.cn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-tillthen-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/app-tillthen-light.svg"><img src="assets/app-tillthen-dark.svg" width="32%" alt="TillThen — Big days, reminders, and plans"></picture></a>
+</p>
 
-## Apps I’m building
+<p align="center">
+  <a href="https://sniptick.soaring-labs.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/shortcuts-deck-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/shortcuts-deck-light.svg">
+      <img src="assets/shortcuts-deck-dark.svg" width="100%" alt="Shortcut Deck — Soft spot for native UI and crisp keyboard shortcuts">
+    </picture>
+  </a>
+</p>
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://tillthen.soaring-labs.cn/"><img src="assets/tillthen.png" width="64" height="64" alt="TillThen app icon"></a><br>
-      <strong>TillThen</strong><br>
-      Birthdays, anniversaries, and plans for the days that matter.<br>
-      <a href="https://tillthen.soaring-labs.cn/">Website</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://fralo.app/"><img src="assets/fralo.png" width="64" height="64" alt="Fralo app icon"></a><br>
-      <strong>Fralo</strong><br>
-      Frame a whole batch of screenshots on your Mac.<br>
-      <a href="https://fralo.app/">Website</a> · <a href="https://github.com/SoaringLabs/Fralo">Source</a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://sniptick.soaring-labs.com/"><img src="assets/sniptick.png" width="64" height="64" alt="SnipTick app icon"></a><br>
-      <strong>SnipTick</strong><br>
-      Fast region and window screenshots from your Mac’s menu bar.<br>
-      <a href="https://sniptick.soaring-labs.com/">Website</a> · <a href="https://github.com/SoaringLabs/SnipTick">Source</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/SoaringLabs/plane-devflow">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/agent-pipeline-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/agent-pipeline-light.svg">
+      <img src="assets/agent-pipeline-dark.svg" width="100%" alt="Plane DevFlow — Plane Issue to Agent Skill to Worktree to GitHub PR">
+    </picture>
+  </a>
+</p>
 
-## Developer tools
+<p align="center">
+  <a href="https://twitter.com/peekbomb">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/desk-stack-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/desk-stack-light.svg">
+      <img src="assets/desk-stack-dark.svg" width="100%" alt="Late-night maker desk and tech stack — Swift, Objective-C, TypeScript, Go, Python">
+    </picture>
+  </a>
+</p>
 
-- [Plane DevFlow](https://github.com/SoaringLabs/plane-devflow) · Agent skills for taking work from a Plane issue to a GitHub pull request.
-
-[Find me on X](https://twitter.com/peekbomb)
+<p align="center">
+  <a href="https://github.com/SoaringLabs">Soaring Labs</a> ·
+  <a href="https://github.com/SoaringLabs/SnipTick">SnipTick Source</a> ·
+  <a href="https://github.com/SoaringLabs/Fralo">Fralo Source</a> ·
+  <a href="https://github.com/SoaringLabs/plane-devflow">Plane DevFlow</a> ·
+  <a href="https://twitter.com/peekbomb">X (@peekbomb)</a>
+</p>
