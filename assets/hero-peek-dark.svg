@@ -182,12 +182,12 @@
 
   <!-- Right Side Content -->
   <g transform="translate(246, 42)">
-    <rect x="0" y="-12" width="292" height="24" rx="12" fill="#161f2e" stroke="#283548"/>
+    <rect x="0" y="-12" width="322" height="24" rx="12" fill="#161f2e" stroke="#283548"/>
     <g transform="translate(14, 0)">
       <circle cx="0" cy="0" r="5" fill="#22c55e" opacity="0.35" class="pulse-anim"/>
       <circle cx="0" cy="0" r="3.2" fill="#22c55e"/>
     </g>
-    <text x="27" y="4" fill="#94a3b8" font-size="10.8" font-weight="600" letter-spacing="0.6" class="mono">BUILDING @SOARINGLABS · EX @ZOLPLAY</text>
+    <text x="27" y="4" fill="#94a3b8" font-size="10.8" font-weight="600" letter-spacing="0.55" class="mono">FRONTEND DEV · @SOARINGLABS · EX @ZOLPLAY</text>
   </g>
 
   <text x="246" y="108" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-0.9" class="sans">
@@ -195,10 +195,10 @@
   </text>
   <rect x="633" y="76" width="4" height="36" rx="2" fill="#7dd3fc" class="caret-anim"/>
 
-  <text x="246" y="144" fill="#cbd5e1" font-size="16" font-weight="500" class="sans">
-    Dev  <tspan fill="#475569">|</tspan>  OSS Enthusiast  <tspan fill="#475569">|</tspan>  Code for fun, code with
+  <text x="246" y="144" fill="#cbd5e1" font-size="15.5" font-weight="500" class="sans">
+    Frontend Dev  <tspan fill="#475569">|</tspan>  OSS Enthusiast  <tspan fill="#475569">|</tspan>  Code for fun, code with
   </text>
-  <g transform="translate(612, 138)">
+  <g transform="translate(668, 138)">
     <g class="heart-anim">
       <path d="M0 6.2 C-0.5 5.8 -7.4 1.4 -7.4 -2.7 C-7.4 -5.4 -5.3 -7.2 -2.8 -7.2 C-1.4 -7.2 -0.3 -6.3 0 -5.4 C0.3 -6.3 1.4 -7.2 2.8 -7.2 C5.3 -7.2 7.4 -5.4 7.4 -2.7 C7.4 1.4 0.5 5.8 0 6.2 Z" fill="#fb7185"/>
     </g>
@@ -206,23 +206,23 @@
 
   <!-- Floating Craft Pills -->
   <g class="tag1">
-    <rect x="246" y="172" width="122" height="32" rx="9" fill="#131c2b" stroke="#283850"/>
+    <rect x="246" y="172" width="136" height="32" rx="9" fill="#131c2b" stroke="#283850"/>
     <circle cx="262" cy="188" r="3.8" fill="#38bdf8"/>
-    <text x="273" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">macOS &amp; iOS</text>
+    <text x="273" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">React &amp; Next.js</text>
   </g>
   <g class="tag2">
-    <rect x="378" y="172" width="104" height="32" rx="9" fill="#17172b" stroke="#322e59"/>
-    <circle cx="394" cy="188" r="3.8" fill="#a78bfa"/>
-    <text x="405" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">Native UI</text>
+    <rect x="392" y="172" width="110" height="32" rx="9" fill="#17172b" stroke="#322e59"/>
+    <circle cx="408" cy="188" r="3.8" fill="#a78bfa"/>
+    <text x="419" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">TypeScript</text>
   </g>
   <g class="tag3">
-    <rect x="492" y="172" width="126" height="32" rx="9" fill="#112224" stroke="#1e4246"/>
-    <circle cx="508" cy="188" r="3.8" fill="#34d399"/>
-    <text x="519" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">Agent Skills</text>
+    <rect x="512" y="172" width="124" height="32" rx="9" fill="#112224" stroke="#1e4246"/>
+    <circle cx="528" cy="188" r="3.8" fill="#34d399"/>
+    <text x="539" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">React Native</text>
   </g>
   <g class="tag4">
-    <rect x="628" y="172" width="122" height="32" rx="9" fill="#231622" stroke="#47263f"/>
-    <circle cx="644" cy="188" r="3.8" fill="#fb7185"/>
-    <text x="655" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">@peekbomb</text>
+    <rect x="646" y="172" width="114" height="32" rx="9" fill="#231622" stroke="#47263f"/>
+    <circle cx="662" cy="188" r="3.8" fill="#fb7185"/>
+    <text x="673" y="192.5" fill="#e2e8f0" font-size="12.5" font-weight="600" class="sans">UI &amp; Motion</text>
   </g>
 </svg>

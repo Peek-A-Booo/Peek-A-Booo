@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-peek-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-peek-light.svg">
-      <img src="assets/hero-peek-dark.svg" width="100%" alt="Peek-a-boo, I’m Ethan — Dev | OSS Enthusiast | Code for fun, code with love">
+      <img src="assets/hero-peek-dark.svg" width="100%" alt="Peek-a-boo, I’m Ethan — Frontend Dev | OSS Enthusiast | Code for fun, code with love">
     </picture>
   </a>
 </p>
@@ -17,7 +17,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/shortcuts-deck-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/shortcuts-deck-light.svg">
-      <img src="assets/shortcuts-deck-dark.svg" width="100%" alt="Shortcut Deck — Soft spot for native UI and crisp keyboard shortcuts">
+      <img src="assets/shortcuts-deck-dark.svg" width="100%" alt="UI & Interaction Craft — Sweating the UI details and crisp keyboard flows">
     </picture>
   </a>
 </p>
@@ -37,7 +37,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/desk-stack-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/desk-stack-light.svg">
-      <img src="assets/desk-stack-dark.svg" width="100%" alt="Late-night maker desk and tech stack — Swift, Objective-C, TypeScript, Go, Python">
+      <img src="assets/desk-stack-dark.svg" width="100%" alt="Late-night maker desk and frontend stack — TypeScript, React, Next.js, Tailwind CSS, Vue, React Native, Expo">
     </picture>
   </a>
 </p>

@@ -66,8 +66,8 @@
 
   <!-- Footer -->
   <text x="16" y="164" fill="#f8fafc" font-size="17" font-weight="700" class="sans">TillThen · 有期</text>
-  <rect x="202" y="149" width="42" height="20" rx="6" fill="#2e1621" stroke="#632940"/>
-  <text x="223" y="162.5" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="600" class="mono">iOS</text>
+  <rect x="194" y="149" width="50" height="20" rx="6" fill="#2e1621" stroke="#632940"/>
+  <text x="219" y="162.5" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="600" class="mono">Expo</text>
   <text x="16" y="185" fill="#94a3b8" font-size="12.5" class="sans">Big days, reminders &amp; plans.</text>
-  <text x="16" y="203" fill="#fb7185" font-size="11.5" font-weight="600" class="mono">App Store · iOS ↗</text>
+  <text x="16" y="203" fill="#fb7185" font-size="11.5" font-weight="600" class="mono">React Native · iOS ↗</text>
 </svg>

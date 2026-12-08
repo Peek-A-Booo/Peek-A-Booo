@@ -38,10 +38,10 @@
     }
     @keyframes marqLeft {
       from { transform: translateX(0px); }
-      to { transform: translateX(-490px); }
+      to { transform: translateX(-504px); }
     }
     @keyframes marqRight {
-      from { transform: translateX(-490px); }
+      from { transform: translateX(-504px); }
       to { transform: translateX(0px); }
     }
 
@@ -102,60 +102,64 @@
 
   <line x1="24" y1="110" x2="252" y2="110" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
 
-  <!-- Right Side: Dual-track Seamless Tech Marquee -->
-  <text x="284" y="32" fill="#94a3b8" font-size="11.2" font-weight="700" letter-spacing="1" class="mono">TOOLBOX &amp; PLAYGROUND</text>
+  <!-- Right Side: Dual-track Seamless Frontend Stack Marquee -->
+  <text x="284" y="32" fill="#94a3b8" font-size="11.2" font-weight="700" letter-spacing="1" class="mono">FRONTEND STACK &amp; CRAFT</text>
   <text x="774" y="32" text-anchor="end" fill="#64748b" font-size="11" class="mono">UTC+8 · Late-night commits</text>
 
   <g clip-path="url(#marq-clip)">
-    <!-- Row 1 (period = 490px) -->
+    <!-- Row 1 (period = 504px): TypeScript · React · Next.js · Tailwind CSS · Vue -->
     <g class="row1">
       <g transform="translate(282, 49)">
-        <rect x="0" y="0" width="76" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="38" y="19" text-anchor="middle" fill="#fb923c" font-size="12.5" font-weight="600" class="mono">Swift</text>
-        <rect x="86" y="0" width="114" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="143" y="19" text-anchor="middle" fill="#7dd3fc" font-size="12.5" font-weight="600" class="mono">Objective-C</text>
-        <rect x="210" y="0" width="108" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="264" y="19" text-anchor="middle" fill="#60a5fa" font-size="12.5" font-weight="600" class="mono">TypeScript</text>
-        <rect x="328" y="0" width="60" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="358" y="19" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600" class="mono">Go</text>
-        <rect x="398" y="0" width="82" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="439" y="19" text-anchor="middle" fill="#fde047" font-size="12.5" font-weight="600" class="mono">Python</text>
+        <rect x="0" y="0" width="106" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="53" y="19" text-anchor="middle" fill="#60a5fa" font-size="12.5" font-weight="600" class="mono">TypeScript</text>
+        <rect x="116" y="0" width="76" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="154" y="19" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="600" class="mono">React</text>
+        <rect x="202" y="0" width="88" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="246" y="19" text-anchor="middle" fill="#f1f5f9" font-size="12.5" font-weight="600" class="mono">Next.js</text>
+        <rect x="300" y="0" width="122" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="361" y="19" text-anchor="middle" fill="#2dd4bf" font-size="12.5" font-weight="600" class="mono">Tailwind CSS</text>
+        <rect x="432" y="0" width="62" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="463" y="19" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600" class="mono">Vue</text>
       </g>
-      <g transform="translate(772, 49)">
-        <rect x="0" y="0" width="76" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="38" y="19" text-anchor="middle" fill="#fb923c" font-size="12.5" font-weight="600" class="mono">Swift</text>
-        <rect x="86" y="0" width="114" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="143" y="19" text-anchor="middle" fill="#7dd3fc" font-size="12.5" font-weight="600" class="mono">Objective-C</text>
-        <rect x="210" y="0" width="108" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="264" y="19" text-anchor="middle" fill="#60a5fa" font-size="12.5" font-weight="600" class="mono">TypeScript</text>
-        <rect x="328" y="0" width="60" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="358" y="19" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600" class="mono">Go</text>
-        <rect x="398" y="0" width="82" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
-        <text x="439" y="19" text-anchor="middle" fill="#fde047" font-size="12.5" font-weight="600" class="mono">Python</text>
+      <g transform="translate(786, 49)">
+        <rect x="0" y="0" width="106" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="53" y="19" text-anchor="middle" fill="#60a5fa" font-size="12.5" font-weight="600" class="mono">TypeScript</text>
+        <rect x="116" y="0" width="76" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="154" y="19" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="600" class="mono">React</text>
+        <rect x="202" y="0" width="88" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="246" y="19" text-anchor="middle" fill="#f1f5f9" font-size="12.5" font-weight="600" class="mono">Next.js</text>
+        <rect x="300" y="0" width="122" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="361" y="19" text-anchor="middle" fill="#2dd4bf" font-size="12.5" font-weight="600" class="mono">Tailwind CSS</text>
+        <rect x="432" y="0" width="62" height="30" rx="8" fill="#171d2c" stroke="#2c3750"/>
+        <text x="463" y="19" text-anchor="middle" fill="#34d399" font-size="12.5" font-weight="600" class="mono">Vue</text>
       </g>
     </g>
 
-    <!-- Row 2 (period = 490px) -->
+    <!-- Row 2 (period = 504px): React Native · Expo · Vite · UI / Motion · AI Workflows -->
     <g class="row2">
       <g transform="translate(282, 87)">
-        <rect x="0" y="0" width="120" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="60" y="19" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" class="sans">macOS Native</text>
-        <rect x="130" y="0" width="98" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="179" y="19" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="600" class="sans">iOS Craft</text>
-        <rect x="238" y="0" width="120" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="298" y="19" text-anchor="middle" fill="#c4b5fd" font-size="12" font-weight="600" class="sans">Agent Skills</text>
-        <rect x="368" y="0" width="112" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="424" y="19" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="600" class="sans">Menu Bar Apps</text>
+        <rect x="0" y="0" width="114" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="57" y="19" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="600" class="sans">React Native</text>
+        <rect x="124" y="0" width="66" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="157" y="19" text-anchor="middle" fill="#c4b5fd" font-size="12" font-weight="600" class="sans">Expo</text>
+        <rect x="200" y="0" width="62" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="231" y="19" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="600" class="sans">Vite</text>
+        <rect x="272" y="0" width="104" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="324" y="19" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="600" class="sans">UI / Motion</text>
+        <rect x="386" y="0" width="108" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="440" y="19" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="600" class="sans">AI Workflows</text>
       </g>
-      <g transform="translate(772, 87)">
-        <rect x="0" y="0" width="120" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="60" y="19" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="600" class="sans">macOS Native</text>
-        <rect x="130" y="0" width="98" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="179" y="19" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="600" class="sans">iOS Craft</text>
-        <rect x="238" y="0" width="120" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="298" y="19" text-anchor="middle" fill="#c4b5fd" font-size="12" font-weight="600" class="sans">Agent Skills</text>
-        <rect x="368" y="0" width="112" height="30" rx="8" fill="#141a26" stroke="#253046"/>
-        <text x="424" y="19" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="600" class="sans">Menu Bar Apps</text>
+      <g transform="translate(786, 87)">
+        <rect x="0" y="0" width="114" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="57" y="19" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="600" class="sans">React Native</text>
+        <rect x="124" y="0" width="66" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="157" y="19" text-anchor="middle" fill="#c4b5fd" font-size="12" font-weight="600" class="sans">Expo</text>
+        <rect x="200" y="0" width="62" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="231" y="19" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="600" class="sans">Vite</text>
+        <rect x="272" y="0" width="104" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="324" y="19" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="600" class="sans">UI / Motion</text>
+        <rect x="386" y="0" width="108" height="30" rx="8" fill="#141a26" stroke="#253046"/>
+        <text x="440" y="19" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="600" class="sans">AI Workflows</text>
       </g>
     </g>
 

@@ -86,5 +86,5 @@
   <rect x="192" y="149" width="52" height="20" rx="6" fill="#e0f2fe" stroke="#bae6fd"/>
   <text x="218" y="162.5" text-anchor="middle" fill="#0369a1" font-size="11" font-weight="600" class="sans">⌥⇧4</text>
   <text x="16" y="185" fill="#475569" font-size="12.5" class="sans">Menu bar capture, instant paste.</text>
-  <text x="16" y="203" fill="#0284c7" font-size="11.5" font-weight="600" class="mono">Objective-C · macOS ↗</text>
+  <text x="16" y="203" fill="#0284c7" font-size="11.5" font-weight="600" class="mono">macOS · Screenshot &amp; OCR ↗</text>
 </svg>
