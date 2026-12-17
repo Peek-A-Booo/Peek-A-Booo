@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://sniptick.soaring-labs.com/">
+  <a href="https://github.com/Peek-A-Booo#js-contribution-activity">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/shortcuts-deck-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/shortcuts-deck-light.svg">
-      <img src="assets/shortcuts-deck-dark.svg" width="100%" alt="UI & Interaction Craft — Sweating the UI details and crisp keyboard flows">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
+      <img src="assets/contributions-dark.svg" width="100%" alt="Pixel ghost — GitHub contributions in the last year">
     </picture>
   </a>
 </p>
